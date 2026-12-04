@@ -8,12 +8,12 @@
   /* Farben */
   --c-bg: #fbf7f1;          /* warmes Creme */
   --c-bg-soft: #f3ece2;     /* etwas tiefer */
-  --c-ink: #2a3b38;         /* dunkles Petrol-Grün (Text) */
-  --c-ink-soft: #566460;    /* gedämpfter Text */
-  --c-primary: #2f5d52;     /* tiefes Grün/Petrol */
-  --c-primary-dark: #244a41;
-  --c-accent: #c8714b;      /* Terrakotta */
-  --c-accent-soft: #e8b79c;
+  --c-ink: #1e322e;         /* dunkles Petrol-Grün (Text) */
+  --c-ink-soft: #4a5c58;    /* gedämpfter Text */
+  --c-primary: #1f4d44;     /* tiefes Grün/Petrol */
+  --c-primary-dark: #163832;
+  --c-accent: #c45a32;      /* Terrakotta, kräftiger */
+  --c-accent-soft: #e8a07a;
   --c-line: #e3d8c9;        /* Linien / Rahmen */
   --c-white: #ffffff;
 
@@ -58,7 +58,7 @@ h1, h2, h3 {
   margin: 0 0 0.5em;
   letter-spacing: -0.01em;
 }
-h1 { font-size: clamp(2.1rem, 5vw, 3.5rem); }
+h1 { font-size: clamp(2.05rem, 4.6vw, 3.2rem); font-weight: 600; }
 h2 { font-size: clamp(1.7rem, 3.5vw, 2.6rem); }
 h3 { font-size: 1.25rem; }
 
@@ -196,8 +196,8 @@ p { margin: 0 0 1rem; }
   background-color: var(--c-bg);
   background-image:
     url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.08'/></svg>"),
-    radial-gradient(90% 80% at 88% 8%, rgba(200, 113, 75, 0.14) 0%, transparent 52%),
-    radial-gradient(70% 60% at 10% 95%, rgba(47, 93, 82, 0.08) 0%, transparent 55%),
+    radial-gradient(90% 80% at 88% 8%, rgba(196, 90, 50, 0.22) 0%, transparent 52%),
+    radial-gradient(70% 60% at 10% 95%, rgba(31, 77, 68, 0.12) 0%, transparent 55%),
     linear-gradient(170deg, #fbf7f1 0%, #f3ece2 42%, #ead9c8 100%);
   background-size: 120px 120px, auto, auto, auto;
   background-blend-mode: overlay, normal, normal, normal;
@@ -219,10 +219,11 @@ p { margin: 0 0 1rem; }
   gap: clamp(32px, 5vw, 72px);
   align-items: center;
 }
+.hero-line { display: block; }
 .hero-text .lead {
   font-size: 1.18rem;
   color: var(--c-ink-soft);
-  max-width: 34ch;
+  max-width: 42ch;
 }
 .hero-actions {
   display: flex;
@@ -295,6 +296,7 @@ p { margin: 0 0 1rem; }
 /* ---------- Kacheln (gemeinsam) ---------- */
 .problem-card,
 .leistung-card,
+.themen-card,
 .ablauf-steps li,
 .paket-card {
   background: var(--c-white);
@@ -305,6 +307,7 @@ p { margin: 0 0 1rem; }
 }
 .problem-card:hover,
 .leistung-card:hover,
+.themen-card:hover,
 .ablauf-steps li:hover,
 .paket-card:hover {
   transform: translateY(-4px);
@@ -376,7 +379,7 @@ p { margin: 0 0 1rem; }
   font-size: 1.1rem;
   font-weight: 600;
   color: var(--c-accent);
-  background: var(--c-bg-soft);
+  background: #f7eee4;
   width: 46px; height: 46px;
   border-radius: 12px;
   display: flex; align-items: center; justify-content: center;
@@ -385,11 +388,26 @@ p { margin: 0 0 1rem; }
 .leistung-card h3 { color: var(--c-primary); }
 .leistung-card p { margin: 0; color: var(--c-ink-soft); font-size: 0.98rem; }
 
+/* ---------- Themen ---------- */
+.themen { background: var(--c-bg); }
+.themen-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+.themen-card {
+  border-radius: var(--radius);
+  padding: 2rem 1.7rem 1.85rem 1.75rem;
+}
+.themen-card h3 { color: var(--c-primary); }
+.themen-card p { margin: 0; color: var(--c-ink-soft); font-size: 0.98rem; }
+
 /* ---------- Zitat-Band ---------- */
 .quote-band {
   background: var(--c-primary);
   color: var(--c-white);
   text-align: center;
+  border-top: 6px solid var(--c-accent);
 }
 .quote-band blockquote { margin: 0; }
 .quote-band p {
@@ -716,7 +734,8 @@ p { margin: 0 0 1rem; }
 }
 
 @media (max-width: 520px) {
-  .problem-grid { grid-template-columns: 1fr; }
+  .problem-grid,
+  .themen-grid { grid-template-columns: 1fr; }
   .field-row { grid-template-columns: 1fr; }
 }
 

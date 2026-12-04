@@ -10,8 +10,8 @@ Statischer One-Pager (HTML + CSS, kein Build nötig). In Cursor öffnen und verf
 - `images/` – Platzhalterfotos (Stock, Unsplash; später durch eigene Fotos ersetzen)
 
 ## Stil
-"Die klare Lotsin": Sicherheit, Kompetenz, kräftigend.
-Farben: warmes Creme, tiefes Petrol/Grün, Terrakotta-Akzent.
+Lotsin + Ernährungsberaterin: klar, plakativ, für ernsthaft Betroffene (kein Wohlfühl-Bauchgrummeln).
+Farben: warmes Creme, kräftiges Petrol, dominantes Terrakotta.
 Schriften: Fraunces (Überschriften) + Inter (Text), via Google Fonts.
 
 ## Platzhalter – hier bitte ergänzen
@@ -29,6 +29,6 @@ Im Code mit `<!-- Platzhalter ... -->` markiert.
 
 ## Rechtlich vor Veröffentlichung prüfen
 - Preis gegenüber Verbrauchern als Gesamtpreis inkl. USt. (PAngV) – im Entwurf schon so angelegt
-- Keine Heil-/Diagnoseversprechen (HWG, Heilpraktikergesetz) – Formulierungen sind bewusst vorsichtig
+- Keine Heil-/Diagnoseversprechen (HWG, Heilpraktikergesetz) – FODMAP, Elementar-Diät und Laborwerte als Einordnung, nicht als Therapieanweisung
 - Impressum und Datenschutz: Platzhalter durch echte Angaben ersetzen und prüfen lassen
 - Aussage zu SIBO-Häufigkeit wurde bewusst nicht als Zahl aufgenommen
