@@ -1,4 +1,4 @@
-# Die Darm-Fee – One-Pager
+# Die Gesundheitslotsin – One-Pager
 
 Statischer One-Pager (HTML + CSS, kein Build nötig). In Cursor öffnen und verfeinern.
 
@@ -11,7 +11,7 @@ Statischer One-Pager (HTML + CSS, kein Build nötig). In Cursor öffnen und verf
 
 ## Stil
 Lotsin + Ernährungsberaterin: klar, plakativ, für ernsthaft Betroffene (kein Wohlfühl-Bauchgrummeln).
-Farben: warmes Creme, kräftiges Petrol, dominantes Terrakotta.
+Farben: Markengrün `#13B295`, ergänzendes Blau `#1A7BED`, Orange nur als Linie/Kante. Hero-Verlauf bleibt warm.
 Schriften: Fraunces (Überschriften) + Inter (Text), via Google Fonts.
 
 ## Platzhalter – hier bitte ergänzen
