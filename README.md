@@ -18,7 +18,7 @@ Schriften: Fraunces (Überschriften) + Inter (Text), via Google Fonts.
 Im Code mit `<!-- Platzhalter ... -->` markiert.
 
 1. **Logo** – im Header (einfaches SVG als Platzhalter)
-2. **Foto 1** – Hero: Stock-Porträt in `images/platzhalter-portraet.jpg` (durch eigenes Foto ersetzen, Hochformat 4:5)
+2. **Foto 1** – Hero: `images/gesa-portraet.jpg` (Original in `Pic_Auswahl/`)
 3. **Foto 2** – Über mich: Stock-Foto in `images/platzhalter-arbeit.jpg` (durch eigenes Foto ersetzen, Querformat 4:3)
 4. **Foto 3** – Kontakt: Stock-Foto in `images/platzhalter-kontakt.jpg` (durch eigenes Foto ersetzen)
 5. **Qualifikationen** – Abschnitt "Über mich" (bewusst leer)

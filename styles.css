@@ -272,6 +272,9 @@ p { margin: 0 0 1rem; }
   object-position: center top;
   display: block;
 }
+.hero-media .photo-frame img {
+  object-position: 58% 22%;
+}
 .photo-frame.portrait { aspect-ratio: 4 / 5; }
 .photo-frame.landscape { aspect-ratio: 4 / 3; }
 .photo-label {
