@@ -59,10 +59,11 @@
         <p class="hero-trust">Begleitung bei komplexen &amp; seltenen Magen-Darm-Beschwerden &middot; Termine auch abends &amp; am Wochenende</p>
       </div>
       <div class="hero-media">
-        <!-- PLATZHALTER FOTO 1: großes, warmes Porträt von Gesa (zugewandt, natürliches Licht). Hochformat ca. 4:5. -->
-        <div class="photo-placeholder portrait">
-          <span>Foto&nbsp;1<br>Dein Porträt<br><small>warm, zugewandt &middot; Hochformat 4:5</small></span>
-        </div>
+        <!-- PLATZHALTER FOTO 1: Stock-Porträt. Später durch eigenes Foto ersetzen (images/platzhalter-portraet.jpg). Hochformat 4:5. -->
+        <figure class="photo-frame portrait">
+          <img src="images/platzhalter-portraet.jpg" alt="Platzhalter-Porträt – später durch ein eigenes Foto ersetzen" width="960" height="1200" />
+          <figcaption class="photo-label">Platzhalter</figcaption>
+        </figure>
         <div class="hero-badge">
           <strong>90&nbsp;Min.</strong>
           <span>Erstgespräch mit konkreten Handlungs&shy;empfehlungen</span>
@@ -105,10 +106,11 @@
   <section class="section ueber" id="ueber">
     <div class="container ueber-inner">
       <div class="ueber-media">
-        <!-- PLATZHALTER FOTO 2: Gesa am Schreibtisch / beim Recherchieren, wirkt kompetent und nahbar. Querformat 4:3. -->
-        <div class="photo-placeholder landscape">
-          <span>Foto&nbsp;2<br>Du bei der Arbeit<br><small>Recherche / Beratung &middot; Querformat 4:3</small></span>
-        </div>
+        <!-- PLATZHALTER FOTO 2: Stock-Foto Recherche/Arbeit. Später durch eigenes Foto ersetzen (images/platzhalter-arbeit.jpg). Querformat 4:3. -->
+        <figure class="photo-frame landscape">
+          <img src="images/platzhalter-arbeit.jpg" alt="Platzhalter: Recherche und Beratung – später durch ein eigenes Foto ersetzen" width="1200" height="900" />
+          <figcaption class="photo-label">Platzhalter</figcaption>
+        </figure>
       </div>
       <div class="ueber-text">
         <p class="eyebrow">Warum ausgerechnet ich?</p>
@@ -277,6 +279,11 @@
   <section class="section kontakt" id="kontakt">
     <div class="container kontakt-inner">
       <div class="kontakt-text">
+        <!-- PLATZHALTER FOTO 3: Stock-Foto Ernährung. Später durch eigenes Foto ersetzen (images/platzhalter-kontakt.jpg). -->
+        <figure class="photo-frame landscape kontakt-photo">
+          <img src="images/platzhalter-kontakt.jpg" alt="Platzhalter: frische Ernährung – später durch ein eigenes Foto ersetzen" width="1200" height="900" />
+          <figcaption class="photo-label">Platzhalter</figcaption>
+        </figure>
         <p class="eyebrow">Dein nächster Schritt</p>
         <h2>Lass uns sprechen</h2>
         <p>
@@ -331,7 +338,7 @@
         </div>
         <label class="checkbox">
           <input type="checkbox" name="privacy" required />
-          <span>Ich habe die <a href="#datenschutz">Datenschutzhinweise</a> gelesen. *</span>
+          <span>Ich habe die <a href="datenschutz.html">Datenschutzhinweise</a> gelesen. *</span>
         </label>
         <button type="submit" class="btn btn-primary btn-block">Anfrage senden</button>
         <!-- Hinweis Gesa: Formular in Cursor an dein Mail-/Form-Tool anbinden. -->
@@ -340,21 +347,20 @@
   </section>
 
   <!-- ====================== FOOTER ====================== -->
-  <footer class="site-footer" id="datenschutz">
+  <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
         <span class="brand-text">Die Darm-Fee</span>
         <p>Deine Lotsin durch den Medizindschungel.</p>
       </div>
       <nav class="footer-nav" aria-label="Rechtliches">
-        <a href="#impressum">Impressum</a>
-        <a href="#datenschutz">Datenschutz</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
         <a href="#top">Nach oben &uarr;</a>
       </nav>
     </div>
     <div class="container footer-legal">
       <p>&copy; <span id="year">2026</span> Die Darm-Fee. Diese Website ersetzt keine medizinische Beratung oder Behandlung.</p>
-      <!-- Platzhalter: Impressum & Datenschutz ergänzen (Pflicht!). -->
     </div>
   </footer>
 

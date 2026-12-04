@@ -229,28 +229,42 @@ p { margin: 0 0 1rem; }
 }
 .hero-badge span { font-size: 0.85rem; color: var(--c-ink-soft); }
 
-/* ---------- Foto-Platzhalter ---------- */
-.photo-placeholder {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  background:
-    repeating-linear-gradient(45deg, var(--c-bg-soft) 0 14px, #ece3d6 14px 28px);
-  border: 2px dashed var(--c-accent-soft);
+/* ---------- Fotos (aktuell Stock-Platzhalter) ---------- */
+.photo-frame {
+  position: relative;
+  margin: 0;
   border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  background: var(--c-bg-soft);
+}
+.photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+.photo-frame.portrait { aspect-ratio: 4 / 5; }
+.photo-frame.landscape { aspect-ratio: 4 / 3; }
+.photo-label {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  margin: 0;
+  background: rgba(251, 247, 241, 0.92);
   color: var(--c-ink-soft);
+  font-size: 0.72rem;
   font-weight: 600;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.38em 0.8em;
+  border-radius: 999px;
 }
-.photo-placeholder span { line-height: 1.5; }
-.photo-placeholder small {
-  font-weight: 400;
-  font-size: 0.8rem;
-  opacity: 0.8;
+.kontakt-photo {
+  margin-bottom: 1.6rem;
+  aspect-ratio: 16 / 10;
 }
-.photo-placeholder.portrait { aspect-ratio: 4 / 5; }
-.photo-placeholder.landscape { aspect-ratio: 4 / 3; }
 
 /* ---------- Problem ---------- */
 .problem { background: var(--c-white); }
@@ -552,6 +566,74 @@ p { margin: 0 0 1rem; }
 .footer-nav a:hover { color: var(--c-white); }
 .footer-legal { padding-top: 1.5rem; }
 .footer-legal p { margin: 0; font-size: 0.85rem; color: #93a099; }
+
+/* ---------- Rechtstexte (Impressum / Datenschutz) ---------- */
+.legal {
+  padding: clamp(48px, 7vw, 88px) 0 clamp(72px, 9vw, 120px);
+}
+.legal-wrap {
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.legal,
+.legal p,
+.legal li,
+.legal a {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.legal-meta {
+  color: var(--c-ink-soft);
+  font-size: 0.95rem;
+  margin-bottom: 1.4rem;
+}
+.legal-alert {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  background: var(--c-bg-soft);
+  border: 1px solid var(--c-line);
+  border-left: 4px solid var(--c-accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 1rem 1.25rem;
+  margin: 0 0 2.2rem;
+  color: var(--c-ink-soft);
+  font-size: 0.95rem;
+}
+.legal-alert strong { color: var(--c-ink); }
+.ph {
+  background: #f8e6d4;
+  color: var(--c-ink);
+  padding: 0.05em 0.28em;
+  border-radius: 4px;
+}
+.legal h2 {
+  font-size: 1.35rem;
+  margin-top: 2.2rem;
+  color: var(--c-primary);
+}
+.legal h3 { font-size: 1.08rem; margin-top: 1.4rem; }
+.legal p,
+.legal li { color: var(--c-ink-soft); }
+.legal ul { padding-left: 1.2rem; }
+.legal li { margin-bottom: 0.4rem; }
+.legal address {
+  font-style: normal;
+  background: var(--c-white);
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.4rem;
+  margin: 1rem 0 1.5rem;
+  line-height: 1.7;
+}
+.legal-back { margin-top: 2.8rem; }
+.legal-back a {
+  text-decoration: none;
+  font-weight: 600;
+}
+.legal-back a:hover { text-decoration: underline; }
+.footer-nav a[aria-current="page"] { color: var(--c-white); }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 920px) {

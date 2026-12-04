@@ -3,8 +3,11 @@
 Statischer One-Pager (HTML + CSS, kein Build nötig). In Cursor öffnen und verfeinern.
 
 ## Dateien
-- `index.html` – gesamte Seite (ein Dokument)
+- `index.html` – Startseite (One-Pager)
+- `impressum.html` – Impressum (Beispieltext, Angaben ersetzen)
+- `datenschutz.html` – Datenschutzerklärung (Beispieltext, Angaben ersetzen)
 - `styles.css` – Gestaltung
+- `images/` – Platzhalterfotos (Stock, Unsplash; später durch eigene Fotos ersetzen)
 
 ## Stil
 "Die klare Lotsin": Sicherheit, Kompetenz, kräftigend.
@@ -15,16 +18,17 @@ Schriften: Fraunces (Überschriften) + Inter (Text), via Google Fonts.
 Im Code mit `<!-- Platzhalter ... -->` markiert.
 
 1. **Logo** – im Header (einfaches SVG als Platzhalter)
-2. **Foto 1** – Hero: großes Porträt, Hochformat 4:5
-3. **Foto 2** – Über mich: bei der Arbeit, Querformat 4:3
-4. **Qualifikationen** – Abschnitt "Über mich" (bewusst leer)
-5. **Preise & Pakete** – Vorschläge/Platzhalter, anpassen
-6. **Telefon & E-Mail** – im Kontaktteil und Footer
-7. **Formular** – an dein Mail-/Form-Tool anbinden
-8. **Impressum & Datenschutz** – rechtlich Pflicht, noch leer
+2. **Foto 1** – Hero: Stock-Porträt in `images/platzhalter-portraet.jpg` (durch eigenes Foto ersetzen, Hochformat 4:5)
+3. **Foto 2** – Über mich: Stock-Foto in `images/platzhalter-arbeit.jpg` (durch eigenes Foto ersetzen, Querformat 4:3)
+4. **Foto 3** – Kontakt: Stock-Foto in `images/platzhalter-kontakt.jpg` (durch eigenes Foto ersetzen)
+5. **Qualifikationen** – Abschnitt "Über mich" (bewusst leer)
+6. **Preise & Pakete** – Vorschläge/Platzhalter, anpassen
+7. **Telefon & E-Mail** – im Kontaktteil und Footer
+8. **Formular** – an dein Mail-/Form-Tool anbinden
+9. **Impressum & Datenschutz** – Beispieltexte in `impressum.html` und `datenschutz.html`; gelb markierte Platzhalter ersetzen und rechtlich prüfen lassen
 
 ## Rechtlich vor Veröffentlichung prüfen
 - Preis gegenüber Verbrauchern als Gesamtpreis inkl. USt. (PAngV) – im Entwurf schon so angelegt
 - Keine Heil-/Diagnoseversprechen (HWG, Heilpraktikergesetz) – Formulierungen sind bewusst vorsichtig
-- Impressum und Datenschutz ergänzen
+- Impressum und Datenschutz: Platzhalter durch echte Angaben ersetzen und prüfen lassen
 - Aussage zu SIBO-Häufigkeit wurde bewusst nicht als Zahl aufgenommen
