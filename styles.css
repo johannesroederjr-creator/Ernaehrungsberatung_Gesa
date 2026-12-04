@@ -183,11 +183,37 @@ p { margin: 0 0 1rem; }
 
 /* ---------- Hero ---------- */
 .hero {
-  background:
-    radial-gradient(120% 90% at 85% 0%, var(--c-bg-soft) 0%, var(--c-bg) 55%);
+  position: relative;
+  overflow: hidden;
+  background: var(--c-bg);
   padding: clamp(48px, 7vw, 96px) 0 clamp(56px, 8vw, 110px);
 }
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-color: var(--c-bg);
+  background-image:
+    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)' opacity='0.08'/></svg>"),
+    radial-gradient(90% 80% at 88% 8%, rgba(200, 113, 75, 0.14) 0%, transparent 52%),
+    radial-gradient(70% 60% at 10% 95%, rgba(47, 93, 82, 0.08) 0%, transparent 55%),
+    linear-gradient(170deg, #fbf7f1 0%, #f3ece2 42%, #ead9c8 100%);
+  background-size: 120px 120px, auto, auto, auto;
+  background-blend-mode: overlay, normal, normal, normal;
+}
+.hero-bg-grain {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.07;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
 .hero-inner {
+  position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
   gap: clamp(32px, 5vw, 72px);
@@ -266,8 +292,27 @@ p { margin: 0 0 1rem; }
   aspect-ratio: 16 / 10;
 }
 
+/* ---------- Kacheln (gemeinsam) ---------- */
+.problem-card,
+.leistung-card,
+.ablauf-steps li,
+.paket-card {
+  background: var(--c-white);
+  border: 1px solid var(--c-line);
+  border-left: 4px solid var(--c-accent);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.problem-card:hover,
+.leistung-card:hover,
+.ablauf-steps li:hover,
+.paket-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+}
+
 /* ---------- Problem ---------- */
-.problem { background: var(--c-white); }
+.problem { background: var(--c-bg-soft); }
 .problem-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -275,10 +320,8 @@ p { margin: 0 0 1rem; }
   margin: 2.5rem 0;
 }
 .problem-card {
-  background: var(--c-bg);
-  border: 1px solid var(--c-line);
   border-radius: var(--radius);
-  padding: 1.6rem 1.4rem;
+  padding: 2rem 1.5rem 1.85rem 1.55rem;
 }
 .problem-card h3 { font-size: 1.1rem; color: var(--c-primary); }
 .problem-card p { margin: 0; color: var(--c-ink-soft); font-size: 0.98rem; }
@@ -318,20 +361,16 @@ p { margin: 0 0 1rem; }
 .ueber-list span { color: var(--c-ink); font-weight: 600; }
 
 /* ---------- Leistungen ---------- */
-.leistungen { background: var(--c-white); }
+.leistungen { background: var(--c-bg-soft); }
 .leistungen-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
 }
 .leistung-card {
-  background: var(--c-bg);
-  border: 1px solid var(--c-line);
   border-radius: var(--radius);
-  padding: 2rem 1.7rem;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  padding: 2rem 1.7rem 2rem 1.75rem;
 }
-.leistung-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-soft); }
 .leistung-icon {
   font-family: var(--font-head);
   font-size: 1.1rem;
@@ -373,8 +412,6 @@ p { margin: 0 0 1rem; }
   gap: 1.5rem;
 }
 .ablauf-steps li {
-  background: var(--c-white);
-  border: 1px solid var(--c-line);
   border-radius: var(--radius);
   padding: 2rem 1.7rem;
   text-align: center;
@@ -393,7 +430,7 @@ p { margin: 0 0 1rem; }
 .ablauf-steps p { margin: 0; color: var(--c-ink-soft); font-size: 0.98rem; }
 
 /* ---------- Pakete ---------- */
-.pakete { background: var(--c-white); }
+.pakete { background: var(--c-bg-soft); }
 .pakete-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -402,18 +439,29 @@ p { margin: 0 0 1rem; }
 }
 .paket-card {
   position: relative;
-  background: var(--c-bg);
-  border: 1px solid var(--c-line);
   border-radius: var(--radius-lg);
-  padding: 2.2rem 1.9rem;
+  padding: 2.2rem 1.9rem 2.2rem 1.95rem;
   display: flex;
   flex-direction: column;
 }
 .paket-card.featured {
   background: var(--c-primary);
   border-color: var(--c-primary);
+  border-left-color: var(--c-accent);
   color: var(--c-white);
   box-shadow: var(--shadow);
+}
+.paket-card.featured:hover {
+  border-color: var(--c-primary);
+  border-left-color: var(--c-accent);
+}
+.paket-card.featured .btn-primary {
+  background: var(--c-white);
+  color: var(--c-primary);
+}
+.paket-card.featured .btn-primary:hover {
+  background: var(--c-bg);
+  color: var(--c-primary-dark);
 }
 .paket-card.featured h3,
 .paket-card.featured .amount { color: var(--c-white); }
