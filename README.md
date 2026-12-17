@@ -12,7 +12,7 @@ Statischer One-Pager (HTML + CSS, kein Build nötig). In Cursor öffnen und verf
 ## Stil
 Lotsin + Ernährungsberaterin: klar, plakativ, für ernsthaft Betroffene (kein Wohlfühl-Bauchgrummeln).
 Farben: Markengrün `#13B295`, ergänzendes Blau `#1A7BED`, Orange nur als Linie/Kante. Hero-Verlauf bleibt warm.
-Schriften: Fraunces (Überschriften) + Inter (Text), via Google Fonts.
+Schriften: Fraunces (Überschriften) + Inter (Text), lokal eingebunden in `fonts/` (keine Verbindung zu Google).
 
 ## Platzhalter – hier bitte ergänzen
 Im Code mit `<!-- Platzhalter ... -->` markiert.
@@ -23,9 +23,9 @@ Im Code mit `<!-- Platzhalter ... -->` markiert.
 4. **Foto 3** – Kontakt: Stock-Foto in `images/platzhalter-kontakt.jpg` (durch eigenes Foto ersetzen)
 5. **Qualifikationen** – Abschnitt "Über mich" (bewusst leer)
 6. **Preise & Pakete** – Vorschläge/Platzhalter, anpassen
-7. **Telefon & E-Mail** – im Kontaktteil und Footer
+7. ~~**Telefon & E-Mail**~~ – erledigt
 8. **Formular** – an dein Mail-/Form-Tool anbinden
-9. **Impressum & Datenschutz** – Beispieltexte in `impressum.html` und `datenschutz.html`; gelb markierte Platzhalter ersetzen und rechtlich prüfen lassen
+9. **Impressum & Datenschutz** – Impressum nach eRecht24 übernommen; in `datenschutz.html` fehlen noch Hosting-Anbieter und Formular-Dienst (gelb markiert)
 
 ## Rechtlich vor Veröffentlichung prüfen
 - Preis gegenüber Verbrauchern als Gesamtpreis inkl. USt. (PAngV) – im Entwurf schon so angelegt
