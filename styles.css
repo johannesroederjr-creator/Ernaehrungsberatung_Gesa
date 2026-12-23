@@ -471,6 +471,7 @@ p { margin: 0 0 1rem; }
   grid-template-columns: repeat(3, 1fr);
   gap: 1.6rem;
   align-items: stretch;
+  margin-top: 2.5rem;
 }
 .paket-card {
   position: relative;
